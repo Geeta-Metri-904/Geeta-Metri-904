@@ -150,8 +150,11 @@ I am exploring how Artificial Intelligence can improve Quality Engineering.
 
 ## 🤝 CONNECT WITH ME
 
-- 💻 GitHub: [Geeta-Metri-904](https://github.com/Geeta-Metri-904)
-- ![Profile Views](https://gitviews.com)
+💻 GitHub: [Geeta-Metri-904](https://github.com/Geeta-Metri-904)
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Geeta-Metri-904&label=Profile%20Views&color=0e75b6&style=flat" alt="Geeta-Metri-904" />
+</p>
 
 ---
 
