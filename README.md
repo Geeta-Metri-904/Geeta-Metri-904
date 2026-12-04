@@ -117,12 +117,6 @@ I am exploring how Artificial Intelligence can improve Quality Engineering.
 
 <table>
 <tr>
-<td align="center" width="33%">
-<h3>💻 GitHub Overview</h3>
-<a href="https://github.com/Geeta-Metri-904">
-<img src="https://ghstats.dev/api/card?username=Geeta-Metri-904&theme=tokyonight" width="100%" alt="GitHub Overview"/>
-</a>
-</td>
 
 <td align="center" width="33%">
 <h3>🔥 Contribution Streak</h3>
@@ -157,6 +151,7 @@ I am exploring how Artificial Intelligence can improve Quality Engineering.
 ## 🤝 CONNECT WITH ME
 
 - 💻 GitHub: [Geeta-Metri-904](https://github.com/Geeta-Metri-904)
+- ![Profile Views](https://gitviews.com)
 
 ---
 
